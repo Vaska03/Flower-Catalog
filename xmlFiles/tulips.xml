@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsltFiles/flowers.xsl"?>
+
+<catalog
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="model_flowers.xsd">
+    <info>
+        <title>Добре дошли в света на лалетата!</title>
+        <description>Лалетата са символ на пролетта и красотата. В нашия каталог ще откриете различни видове лалета – от класическите единични цветове до изящните двуцветни и декоративни сортове. Всяко лале има своя уникална форма, цветове и особености, които го правят специално. Разгледайте нашите лалета и се потопете в магията на тези прелестни пролетни цветя.</description>
+    </info>
+
+    <flowers>
+        <tulips>
+            <name>Едноцветни лалета</name>
+            <latinName>Tulipa single early</latinName>
+            <color>Червен, жълт, бял, розов, оранжев</color>
+            <bloomingPeriod>Ранна пролет</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>25 – 40 см</height>
+            <origin>Турция и Централна Азия, селектирани в Холандия</origin>
+            <interestingFact>Класически сорт с чисти наситени цветове, идеални за градини и букети</interestingFact>
+            <image>
+                <img src="../images/tulips1.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=tCmhxrmdd3E</link>
+        </tulips>
+
+        <tulips>
+            <name>Двуцветни лалета</name>
+            <latinName>Tulipa triumph</latinName>
+            <color>Комбинации от червено, бяло, жълто, розово</color>
+            <bloomingPeriod>Пролет</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>30 – 45 см</height>
+            <origin>Селекция от Холандия</origin>
+            <interestingFact>Контрастните окраски ги правят декоративни и привличащи вниманието</interestingFact>
+            <image>
+                <img src="../images/tulips2.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=a9FrYFP0Jrc&amp;t=1s</link>
+        </tulips>
+
+        <tulips>
+            <name>Декоративни лалета</name>
+            <latinName>Tulipa double late</latinName>
+            <color>Червен, розов, жълт, бял и комбинации</color>
+            <bloomingPeriod>Късна пролет</bloomingPeriod>
+            <fragance>Лек аромат</fragance>
+            <height>35 – 50 см</height>
+            <origin>Холандия</origin>
+            <interestingFact>Имат пълни, пухкави цветове, наподобяващи миниатюрни рози, популярни за градински композиции</interestingFact>
+            <image>
+                <img src="../images/tulips3.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=o6iuDUyOan4</link>
+        </tulips>
+
+        <tulips>
+            <name>Лилицветни лалета</name>
+            <latinName>Tulipa lily-flowered</latinName>
+            <color>Червено, бяло, жълто, розово</color>
+            <bloomingPeriod>Средна пролет</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>35 – 50 см</height>
+            <origin>Холандия</origin>
+            <interestingFact>Заострени цветове с изящен силует, наподобяващи лилии</interestingFact>
+            <image>
+                <img src="../images/tulips4.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=qlh_EGSxicg</link>
+        </tulips>
+
+        <tulips>
+            <name>Паррот лалета</name>
+            <latinName>Tulipa parrot</latinName>
+            <color>Червено, жълто, зелено, оранжево и комбинации</color>
+            <bloomingPeriod>Късна пролет</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>40 – 60 см</height>
+            <origin>Холандия</origin>
+            <interestingFact>Разрошени, декоративни цветове, наподобяващи пъстри пера</interestingFact>
+            <image>
+                <img src="../images/tulips5.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=J4VCS1pITm0</link>
+        </tulips>
+    </flowers>
+</catalog>

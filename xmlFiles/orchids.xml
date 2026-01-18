@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsltFiles/flowers.xsl"?>
+
+<catalog
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="model_flowers.xsd">
+    
+    <info>
+        <title>Добре дошли в света на орхидеите!</title>
+        <description>Орхидеите са символ на изящество, елегантност и екзотика. В нашия каталог ще откриете различни видове – от популярните фаленопсиси до впечатляващите ванда и катлея. Всяко цвете има уникална форма, цвят и аромат, които го правят специално. Разгледайте нашите орхидеи и се потопете в магията на тези изящни и екзотични растения.</description>
+    </info>
+
+    <flowers>
+        <orchids>
+            <name>Фаленопсис</name>
+            <latinName>Phalaenopsis</latinName>
+            <color>Бял, розов, лилав, жълт и комбинации</color>
+            <bloomingPeriod>От пролет до есен, цъфтят многократно</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>30 – 60 см</height>
+            <origin>Югоизточна Азия</origin>
+            <interestingFact>Най-популярните орхидеи за дома, с елегантни „пеперудени“ цветове, издържат дълго време в саксия.</interestingFact>
+            <image>
+                <img src="../images/orchids1.webp" style="width:250px; height:300px"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=a7Sge6p5FEI</link>
+        </orchids>
+
+        <orchids>
+            <name>Катлея</name>
+            <latinName>Cattleya</latinName>
+            <color>Лилаво, розово, бяло, жълто, оранжево</color>
+            <bloomingPeriod>Пролет – лято</bloomingPeriod>
+            <fragance>Силен и приятен аромат</fragance>
+            <height>40 – 70 см</height>
+            <origin>Южна Америка</origin>
+            <interestingFact>Наричат ги „кралици на орхидеите“ заради големите и впечатляващи цветове и интензивен аромат.</interestingFact>
+            <image>
+                <img src="../images/orchids2.webp" style="width:250px; height:300px"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=vgHaLpN7nb4</link>
+        </orchids>
+
+        <orchids>
+            <name>Дендробиум</name>
+            <latinName>Dendrobium</latinName>
+            <color>Бял, розов, лилав, жълт</color>
+            <bloomingPeriod>Пролет – есен, зависи от сорта</bloomingPeriod>
+            <fragance>Лек аромат</fragance>
+            <height>30 – 90 см</height>
+            <origin>Азия и Австралия</origin>
+            <interestingFact>Дендробиумите имат издръжливи стъбла и могат да цъфтят многократно при подходяща грижа.</interestingFact>
+            <image>
+                <img src="../images/orchid3.webp" style="width:250px; height:300px"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=PV8cEixDjOg</link>
+        </orchids>
+
+        <orchids>
+            <name>Ванда</name>
+            <latinName>Vanda</latinName>
+            <color>Синьо, лилаво, розово, оранжево, бяло</color>
+            <bloomingPeriod>Пролет – есен</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>60 – 100 см</height>
+            <origin>Югоизточна Азия</origin>
+            <interestingFact>Вандите имат ярки, наситени цветове и са предпочитани за декоративни аранжировки и изложби.</interestingFact>
+            <image>
+                <img src="../images/orchids4.webp" style="width:250px; height:300px"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=Gi4F-2E4G68</link>
+        </orchids>
+
+        <orchids>
+            <name>Онцидум</name>
+            <latinName>Oncidium</latinName>
+            <color>Жълт, кафяв, оранжев, бял</color>
+            <bloomingPeriod>Пролет – лято</bloomingPeriod>
+            <fragance>Сладък аромат</fragance>
+            <height>30 – 70 см</height>
+            <origin>Южна Америка</origin>
+            <interestingFact>Наричат ги „танцуващи орхидеи“ заради формата на цветовете, които приличат на малки танцьори.</interestingFact>
+            <image>
+                <img src="../images/orchid5.webp" style="width:250px; height:300px"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=4Euo76PwRuU</link>
+        </orchids>
+    </flowers>
+</catalog>

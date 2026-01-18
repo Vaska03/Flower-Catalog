@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsltFiles/flowers.xsl"?>
+
+<catalog
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="model_flowers.xsd">
+   
+   
+    <info>
+        <title>Добре дошли в света на хризантемите!</title>
+        <description>
+            Хризантемите са символ на издръжливост, красота и разнообразие. 
+            В нашия каталог ще откриете различни видове – от миниатюрни сортове до впечатляващи големи цветове. 
+            Всяко цвете има уникален цвят, форма и аромат, които го правят специално. 
+            Разгледайте нашите хризантеми и се потопете в магията на тези есенни градински красоти.
+        </description>
+    </info>
+
+    <flowers>
+        <chrysanthemums>
+            <name>Помпонни хризантеми</name>
+            <latinName>Chrysanthemum pompon</latinName>
+            <color>Бял, жълт, розов, червен, лилав</color>
+            <bloomingPeriod>Късно лято – есен</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>30 – 60 см</height>
+            <origin>Източна Азия</origin>
+            <interestingFact>Помпонните хризантеми имат сферични цветове, които наподобяват миниатюрни топки и са популярни за букети и градини.</interestingFact>
+            <image>
+                <img src="../images/hrizantema1.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/shorts/E3ekE2Hrk-0</link>
+        </chrysanthemums>
+
+        <chrysanthemums>
+            <name>Китайски хризантеми</name>
+            <latinName>Chrysanthemum indicum</latinName>
+            <color>Бял, жълт, розов, червен, лилав</color>
+            <bloomingPeriod>Късно лято – есен</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>30 – 60 см</height>
+            <origin>Източна Азия</origin>
+            <interestingFact>Китайските хризантеми са известни със своите многобройни венчелистчета и се използват и за чайове.</interestingFact>
+            <image>
+                <img src="../images/hrizantema2.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=hDXvA01JSAQ</link>
+        </chrysanthemums>
+
+        <chrysanthemums>
+            <name>Кустови хризантеми</name>
+            <latinName>Chrysanthemum morifolium</latinName>
+            <color>Бял, жълт, розов, червен</color>
+            <bloomingPeriod>Късно лято – есен</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>50 – 100 см</height>
+            <origin>Япония</origin>
+            <interestingFact>Кустовите хризантеми образуват плътни, декоративни храсти и са идеални за градински алеи и цветни лехи.</interestingFact>
+            <image>
+                <img src="../images/hrizantema3.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=cNBVCZeMA6g</link>
+        </chrysanthemums>
+
+        <chrysanthemums>
+            <name>Декоративни хризантеми</name>
+            <latinName>Chrysanthemum decorative</latinName>
+            <color>Червен, розов, бял, жълт, лилав</color>
+            <bloomingPeriod>Късно лято – есен</bloomingPeriod>
+            <fragance>Обикновено лек аромат</fragance>
+            <height>30 – 90 см</height>
+            <origin>Европа и Азия</origin>
+            <interestingFact>Декоративните хризантеми се използват за големи букети и градински аранжировки, благодарение на обилния си цъфтеж и разнообразни цветове.</interestingFact>
+            <image>
+                <img src="../images/hrizantema4.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/shorts/wkozJZK9YOc</link>
+        </chrysanthemums>
+    </flowers>
+</catalog>

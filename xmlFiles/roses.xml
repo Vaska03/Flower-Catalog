@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsltFiles/flowers.xsl"?>
+
+<catalog
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="model_flowers.xsd">
+    
+    <info>
+        <title>Добре дошли в света на розите!</title>
+        <description>Розите са символ на красота, любов и елегантност. В нашия каталог ще откриете разнообразие от видове – от класическите чаено-хибридни рози до нежните миниатюрни сортове и ароматните английски рози. Всяко цвете разказва своята история чрез формата, цвета и аромата си, а правилната грижа разкрива пълния им блясък. Разгледайте нашите рози и се потопете в магията на тези вечни градински красоти.</description>
+    </info>
+
+    <flowers>
+        <roses>
+            <name>Чаено-хибридни рози</name>
+            <latinName>Rosa hybrida</latinName>
+            <color>червен, розов, бял, жълт</color>
+            <bloomingPeriod>От късна пролет до есен, с възможност за повторен цъфтеж през сезона</bloomingPeriod>
+            <fragance>Силен и приятен аромат</fragance>
+            <height>50 – 150 см</height>
+            <origin>Създадена чрез кръстосване на стари градински рози през XIX век</origin>
+            <interestingFact>Чаено-хибридните рози са най-популярният вид градински рози в света и се използват широко за букети и декоративни аранжировки заради елегантните си цветове и дълготрайната свежест</interestingFact>
+            <image>
+                <img src="../images/roses1.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=vmfyX_Z8sgQ</link>
+        </roses>
+
+        <roses>
+            <name>Флорибунда</name>
+            <latinName>Rosa floribunda</latinName>
+            <color>Червен, розов, жълт, бял, оранжев и комбинации</color>
+            <bloomingPeriod>От пролет до късна есен, с многобройни последователни цъфтежи</bloomingPeriod>
+            <fragance>Обикновено лек аромат или почти без аромат</fragance>
+            <height>30 – 90 см</height>
+            <origin>Получена чрез кръстосване на чаено-хибридни рози и полиантови рози</origin>
+            <interestingFact>Флорибунда розите са известни с обилния си цъфтеж и груповото подреждане на цветовете, което ги прави чудесни за цветни алеи и градини.</interestingFact>
+            <image>
+                <img src="../images/roses2.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=VBw0U2TzPPw</link>
+        </roses>
+
+        <roses>
+            <name>Катерливи рози</name>
+            <latinName>Rosa climber</latinName>
+            <color>Червен, розов, бял, жълт, оранжев и комбинации</color>
+            <bloomingPeriod>Пролет и лято, някои сортове цъфтят повторно през сезона</bloomingPeriod>
+            <fragance>Много сортове имат силен аромат</fragance>
+            <height>2 – 6 м (може да се увиват по арки, стени и огради)</height>
+            <origin>Създадени чрез селекция на различни градински и диви рози</origin>
+            <interestingFact>Катерливите рози се използват за покриване на стени, арки и огради, като създават впечатляващи декоративни ефекти с обилния си цъфтеж и дълги гъвкави стъбла.</interestingFact>
+            <image>
+                <img src="../images/roses3.jpg" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=2YFTfqg3rO4</link>
+        </roses>
+
+        <roses>
+            <name>Миниатюрни рози</name>
+            <latinName>Rosa miniatura</latinName>
+            <color>Червен, розов, бял, жълт, оранжев и комбинации</color>
+            <bloomingPeriod>От пролет до късна есен, цъфтят многократно</bloomingPeriod>
+            <fragance>Лек аромат или почти без аромат</fragance>
+            <height>15 – 30 см</height>
+            <origin>Получени чрез селекция на малки сортове градински рози</origin>
+            <interestingFact>Миниатюрните рози са подходящи за саксии, балкони и малки градини. Те имат компактни размери, но обилен цъфтеж, което ги прави много декоративни и лесни за отглеждане</interestingFact>
+            <image>
+                <img src="../images/roses4.jpg" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/shorts/1e5ZGMBTEx8</link>
+        </roses>
+
+        <roses>
+            <name>Английски рози</name>
+            <latinName>Rosa anglica</latinName>
+            <color>Розови, кремави, червени и комбинации, често с „ретро“ нюанси</color>
+            <bloomingPeriod>Пролет до есен, някои сортове многократно цъфтящи</bloomingPeriod>
+            <fragance>Изключително богат и интензивен аромат</fragance>
+            <height>90 – 150 см</height>
+            <origin>Създадени чрез комбиниране на стари градински рози и чаено-хибридни рози от британски селекционери</origin>
+            <interestingFact>Английските рози се отличават с елегантната си форма, пищните цветове и силния аромат, които ги правят идеални за декоративни градини и ароматни букети.</interestingFact>
+            <image>
+                <img src="../images/roses5.jpg" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=arB1ptEeyac</link>
+        </roses>
+
+        <roses>
+            <name>Диви рози</name>
+            <latinName>Rosa canina (шипка) и други видове</latinName>
+            <color>Обикновено бял или розов, някои видове червени или жълти</color>
+            <bloomingPeriod>Пролет – началото на лятото</bloomingPeriod>
+            <fragance>Лек аромат</fragance>
+            <height>1 – 3 м</height>
+            <origin>Естествено срещащи се в дивата природа по целия свят</origin>
+            <interestingFact>Дивите рози са изключително издръжливи и непретенциозни. Плодчетата им (шипките) са богати на витамин C и често се използват за чайове, сладка и лекарства.</interestingFact>
+            <image>
+                <img src="../images/roses6.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=twVnbvfajSc</link>
+        </roses>
+    </flowers>
+</catalog>

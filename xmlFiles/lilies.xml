@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsltFiles/flowers.xsl"?>
+
+<catalog
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="model_flowers.xsd">
+    
+    <info>
+        <title>Добре дошли в света на лилиите!</title>
+        <description>
+            Лилиите са символ на чистота, елегантност и благородство.
+            Те впечатляват с големите си цветове, богат аромат и разнообразие от цветове.
+            В нашия каталог ще откриете различни видове лилии, подходящи както за градини,
+            така и за декоративни букети.
+        </description>
+    </info>
+
+    <flowers>
+        <lilies>
+            <name>Азиатски лилии</name>
+            <latinName>Lilium asiatic</latinName>
+            <color>Бял, жълт, оранжев, червен, розов</color>
+            <bloomingPeriod>Ранно лято</bloomingPeriod>
+            <fragance>Без аромат или много лек</fragance>
+            <height>60 – 120 см</height>
+            <origin>Азия</origin>
+            <interestingFact>Азиатските лилии са много издръжливи и лесни за отглеждане, което ги прави идеални за начинаещи градинари.</interestingFact>
+            <image>
+                <img src="../images/lilies1.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=yybXuAQ1ttc</link>
+        </lilies>
+
+        <lilies>
+            <name>Ориенталски лилии</name>
+            <latinName>Lilium orientalis</latinName>
+            <color>Бял, розов, червен</color>
+            <bloomingPeriod>Средата на лятото</bloomingPeriod>
+            <fragance>Много силен и сладък аромат</fragance>
+            <height>80 – 150 см</height>
+            <origin>Япония</origin>
+            <interestingFact>Ориенталските лилии са известни със силния си аромат и големи, впечатляващи цветове.</interestingFact>
+            <image>
+                <img src="../images/lilies2.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=CgPgSo9qaic</link>
+        </lilies>
+
+        <lilies>
+            <name>Тръбни лилии</name>
+            <latinName>Lilium longiflorum</latinName>
+            <color>Бял</color>
+            <bloomingPeriod>Лято</bloomingPeriod>
+            <fragance>Силен аромат</fragance>
+            <height>90 – 150 см</height>
+            <origin>Япония</origin>
+            <interestingFact>Тръбните лилии са известни още като Великденски лилии и често се използват в официални аранжировки.</interestingFact>
+            <image>
+                <img src="../images/lilies3.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/watch?v=TpFa0ysfxJA</link>
+        </lilies>
+
+        <lilies>
+            <name>Диви лилии</name>
+            <latinName>Lilium martagon</latinName>
+            <color>Розов, лилав</color>
+            <bloomingPeriod>Началото на лятото</bloomingPeriod>
+            <fragance>Лек аромат</fragance>
+            <height>80 – 140 см</height>
+            <origin>Европа</origin>
+            <interestingFact>Дивите лилии са защитени в някои региони и се срещат в естествена горска среда.</interestingFact>
+            <image>
+                <img src="../images/lilies4.webp" style="width:250px; height:300px;"/>
+            </image>
+            <link>https://www.youtube.com/shorts/R84958XDOLw</link>
+        </lilies>
+    </flowers>
+</catalog>
